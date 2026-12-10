@@ -5,6 +5,10 @@ also the tag of the docker image and the git tag. See "Releasing" in [README.md]
 
 ## Unreleased
 
+## 2026-12-10
+
+- Upgraded the Docker runtime from Node.js 24 to Node.js 26.
+
 ## 2026-11-27
 
 - The speaking time is at most 24 hours, and a title at most 200 characters; the server rejects longer ones.
